@@ -1,0 +1,24 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+*secret*
+*token*
+*password*
+*credential*
+
+# SSH & GPG keys
+.ssh/
+*.key
+*.pem
+*.pub
+id_rsa*
+id_ed25519*
+*.gpg
+
+# Cache, logs & temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+__pycache__/
