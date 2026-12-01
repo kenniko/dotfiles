@@ -1,6 +1,6 @@
 # Dotfiles Caelestia
 
-Repository konfigurasi Caelestia untuk Arch Linux menggunakan `GNU Stow`.
+konfigurasi Caelestia untuk Arch Linux menggunakan `GNU Stow`.
 
 ## Cara Pakai
 
