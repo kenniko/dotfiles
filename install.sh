@@ -12,7 +12,7 @@ if command -v yay &>/dev/null; then
 elif command -v paru &>/dev/null; then
     paru -S --needed --noconfirm caelestia-shell caelestia-cli
 else
-    echo "Warning: AUR helper (yay/paru) tidak ditemukan. Install caelestia-shell & caelestia-cli secara manual."
+    echo "Warning: AUR helper (yay/paru) not found. Install caelestia-shell & caelestia-cli manually."
 fi
 
 echo "==> Linking dotfiles with GNU Stow..."
