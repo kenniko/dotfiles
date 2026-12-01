@@ -2,7 +2,7 @@
 
 Repository konfigurasi Caelestia untuk Arch Linux menggunakan `GNU Stow`.
 
-## Cara Pakai (Setelah Install Ulang Arch)
+## Cara Pakai
 
 ```bash
 git clone https://github.com/USERNAME_KAMU/dotfiles.git ~/dotfiles
@@ -10,7 +10,7 @@ cd ~/dotfiles
 ./install.sh
 ```
 
-## Menambahkan Config ke Repo
+## Menambahkan Config
 
 Pindahkan folder config ke dalam `~/dotfiles/.config/`, lalu jalankan `stow`:
 
