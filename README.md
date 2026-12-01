@@ -5,7 +5,7 @@ Repository konfigurasi Caelestia untuk Arch Linux menggunakan `GNU Stow`.
 ## Cara Pakai
 
 ```bash
-git clone https://github.com/USERNAME_KAMU/dotfiles.git ~/dotfiles
+git clone https://github.com/kenniko/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ./install.sh
 ```
