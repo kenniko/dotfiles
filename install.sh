@@ -3,8 +3,8 @@ set -euo pipefail
 
 DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-echo "==> Installing required packages (git, stow, hyprland)..."
-sudo pacman -S --needed --noconfirm git stow hyprland
+echo "==> Installing required packages (git, stow, hyprland, neovim, kitty)..."
+sudo pacman -S --needed --noconfirm git stow hyprland neovim kitty
 
 echo "==> Installing Caelestia packages..."
 if command -v yay &>/dev/null; then
