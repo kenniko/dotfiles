@@ -19,3 +19,7 @@ id_ed25519*
 *.bak
 .DS_Store
 __pycache__/
+
+# generated at runtime, differs per machine
+.config/caelestia/plasma-audio-visualizer-user-cache.conf
+.config/hypr/scheme/current.*

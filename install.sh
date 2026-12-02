@@ -3,8 +3,12 @@ set -euo pipefail
 
 DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-echo "==> Installing required packages (git, stow, hyprland, neovim, kitty)..."
-sudo pacman -S --needed --noconfirm git stow hyprland neovim kitty
+echo "==> Installing required packages..."
+sudo pacman -S --needed --noconfirm \
+    git stow base-devel \
+    hyprland kitty \
+    neovim tree-sitter-cli wl-clipboard \
+    jdk-openjdk
 
 echo "==> Installing Caelestia packages..."
 if command -v yay &>/dev/null; then
@@ -19,4 +23,4 @@ echo "==> Linking dotfiles with GNU Stow..."
 cd "$DOTFILES_DIR"
 stow --restow --target="$HOME" .
 
-echo "==> Done! Caelestia dotfiles are now linked."
+echo "==> Done! Open nvim and run :MasonInstallAll to install LSP servers (jdtls, etc)."

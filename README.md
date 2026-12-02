@@ -26,7 +26,7 @@ Personal configuration for **Arch Linux + Hyprland (Caelestia)** which is manage
 | Component | Description | Location |
 | :--- | :--- | :--- |
 | **Window Manager** | Hyprland | `.config/hypr/` |
-| **Shell & Bar** | Caelestia Shell & Quickshell | `.config/caelestia/`, `.config/quickshell/` |
+| **Shell & Bar** | Caelestia Shell & Quickshell | `.config/caelestia/` |
 | **Terminal** | Kitty (tema Matugen / Caelestia) | `.config/kitty/` |
 | **Editor** | Neovim (NvChad) | `.config/nvim/` |
 
@@ -41,6 +41,8 @@ cd ~/dotfiles
 ```
 
 Script `install.sh` will install the required packages (`git`, `stow`, `hyprland`, `neovim`, `kitty`, and Caelestia packages) then automatically creates symlinks to `$HOME`.
+
+After the first launch of `nvim`, run `:MasonInstallAll` to install the LSP servers (including `jdtls` for Java).
 
 ---
 
