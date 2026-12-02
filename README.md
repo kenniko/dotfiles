@@ -15,8 +15,8 @@ Personal configuration for **Arch Linux + Hyprland (Caelestia)** which is manage
 | ![Homescreen](assets/homescreen.png) |
 | Editor Neovim (NvChad) |
 | ![Terminal](assets/terminal.png) |
-| Kitty  (Matugen Theme / Caelestia) |
-| ![Terminal](assets/terminal.png) |
+| Terminal Kitty  (Matugen Theme / Caelestia) |
+| ![Terminal](assets/kittyterminal.png) |
 
 
 
@@ -50,7 +50,7 @@ Move the config folder into `~/dotfiles/.config/`, then run it `stow`:
 
 ```bash
 mkdir -p ~/dotfiles/.config
-mv ~/.config/<nama-app> ~/dotfiles/.config/
+mv ~/.config/<name-app> ~/dotfiles/.config/
 cd ~/dotfiles
 stow --restow --target="$HOME" .
 ```
