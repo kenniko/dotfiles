@@ -35,7 +35,7 @@ Personal configuration for **Arch Linux + Hyprland (Caelestia)** which is manage
 ## Installation
 
 ```bash
-git clone https://github.com/kenniko/mydotfiles.git ~/dotfiles
+git clone https://github.com/kenniko/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ./install.sh
 ```
