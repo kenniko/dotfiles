@@ -10,12 +10,13 @@ Personal configuration for **Arch Linux + Hyprland (Caelestia)** which is manage
 
 ## Preview
 
-| Homescreen |
+| Homescreen (Hyprland WM) |
 | :---: |
-| Terminal & Editor |
-| :---: |
-| ![Homescreen](assets/homescreen.png) | ![Terminal](assets/terminal.png) |
-
+| ![Homescreen](assets/homescreen.png) |
+| Editor Neovim (NvChad) |
+| ![Terminal](assets/terminal.png) |
+| Kitty  (Matugen Theme / Caelestia) |
+| ![Terminal](assets/terminal.png) |
 
 
 
