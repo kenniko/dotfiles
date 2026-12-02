@@ -10,8 +10,10 @@ Personal configuration for **Arch Linux + Hyprland (Caelestia)** which is manage
 
 ## Preview
 
-| Homescreen | Terminal & Editor |
-| :---: | :---: |
+| Homescreen |
+| :---: |
+| Terminal & Editor |
+| :---: |
 | ![Homescreen](assets/homescreen.png) | ![Terminal](assets/terminal.png) |
 
 
